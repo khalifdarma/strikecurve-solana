@@ -21,7 +21,7 @@ Built for the **Solana Perps & Prediction Markets Hackathon** (Main Track + **Be
 | **Binary Market: SOL > $60 (Predict App)** | https://pm-amm-devnet.vercel.app/market/11777695037374 |
 | **Binary Market: BTC > $48,000 (Predict App)** | https://pm-amm-devnet.vercel.app/market/242877651294233 |
 | **Binary Market: ETH > $1,500 (Predict App)** | https://pm-amm-devnet.vercel.app/market/251319877221911 |
-| **Demo Video (YouTube)** | *(added once YouTube upload completes)* |
+| **Demo Video (YouTube)** | https://youtu.be/PhqyjIBdRXE |
 
 ---
 
