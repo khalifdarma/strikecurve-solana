@@ -1,0 +1,143 @@
+{
+  "cluster": "devnet",
+  "rpcUrl": "https://api.devnet.solana.com",
+  "programId": "GV1FMGHRYBjQLaghE5fnGuYCuCcpdt3GD5xEX3TwN16y",
+  "usdcMint": "3WQ8hCqTNwjrh8WzE2XyoZoUrd1miPcwWfMkmFPUMEWZ",
+  "builderPubkey": "GAC49ewnhFayV8GbUajEuy3XSQs7nchJgxDmr8nTQjYj",
+  "deployedAt": "2026-12-05T04:44:18.479Z",
+  "expiresInDays": 14,
+  "seededPerpSnapshot": {
+    "SOL": {
+      "markPx": 57.111,
+      "oraclePx": 57.1428,
+      "prevDayPx": 67.741,
+      "fundingHr": 0.0000053297,
+      "fundingApr": 0.046688172,
+      "estAnnualVol": 1.6
+    },
+    "BTC": {
+      "markPx": 44654,
+      "oraclePx": 44660,
+      "prevDayPx": 51865,
+      "fundingHr": 0.0000125,
+      "fundingApr": 0.10950000000000001,
+      "estAnnualVol": 1.573
+    },
+    "ETH": {
+      "markPx": 1405.57,
+      "oraclePx": 1406.15,
+      "prevDayPx": 1581.3,
+      "fundingHr": 0.0000125,
+      "fundingApr": 0.10950000000000001,
+      "estAnnualVol": 1.2379
+    }
+  },
+  "multiOutcomeGroup": {
+    "name": "SOL Price Band Dec 19",
+    "asset": "SOL",
+    "lowStrike": 52,
+    "highStrike": 62,
+    "groupId": 209524245098910,
+    "groupPda": "GYHUREXPUe4qc1wsXQxsHQrhrUv2fw4bDMjxXEKkDrH3",
+    "legs": [
+      {
+        "label": "SOL below $52",
+        "pda": "HejiTDoo8Y3oJ6X62DByrYD8QfbFLjYKwiqLGcq9vKQz",
+        "marketId": 8958937708395,
+        "kind": "below",
+        "strikeLow": 52
+      },
+      {
+        "label": "SOL $52 to $62",
+        "pda": "BgNcWuPqfs7ntUe5971kP194zf2dmTybscor6AYLENa8",
+        "marketId": 13911778014769,
+        "kind": "band",
+        "strikeLow": 52,
+        "strikeHigh": 62
+      },
+      {
+        "label": "SOL above $62",
+        "pda": "GuEdeJUWiGEXyhgU4aGhuHFNfxmpxHSaxbgxiKViS4pk",
+        "marketId": 16609508540416,
+        "kind": "above",
+        "strikeHigh": 62
+      }
+    ]
+  },
+  "binaryMarkets": [
+    {
+      "name": "SOL above $60 by Dec 19?",
+      "asset": "SOL",
+      "strike": 60,
+      "marketId": 11777695037374,
+      "marketPda": "GVH8DbLkfGq2Nf3mxnEMu7t58cJMSkrrHKmisWS8pWAf",
+      "initialPriceBps": 3768
+    },
+    {
+      "name": "BTC above $48,000 by Dec 19?",
+      "asset": "BTC",
+      "strike": 48000,
+      "marketId": 242877651294233,
+      "marketPda": "BCc3vrY1tFbfSxVCfwcBvymFPysJEtgoYhLVm5JkBvjB",
+      "initialPriceBps": 3538
+    },
+    {
+      "name": "ETH above $1,500 by Dec 19?",
+      "asset": "ETH",
+      "strike": 1500,
+      "marketId": 251319877221911,
+      "marketPda": "E1eJC4ANMPBfE8VLzqYJ8Wq3J6WabtftX2Tw3jpBefSr",
+      "initialPriceBps": 3549
+    }
+  ],
+  "seedTransactions": [
+    {
+      "label": "Create Binary Market: SOL above $60 by Dec 19?",
+      "signature": "27iWuaktbHFzLcw18YSRUk9NCojMZ66LtH3aayWmKDxYu6pnzgXADmmwJTSDaWNT5tpZ9NWZa5xLB5nkHGuGCQSz",
+      "marketPda": "GVH8DbLkfGq2Nf3mxnEMu7t58cJMSkrrHKmisWS8pWAf",
+      "marketId": 11777695037374
+    },
+    {
+      "label": "Create Binary Market: BTC above $48,000 by Dec 19?",
+      "signature": "24Tv7Jpxd9RR2RCAgQ9Rde6THLTWhCN3SVpBVsqrMmpABENHMPGWEERhnte6PsV6FUZhJA3m7s1B9bqvusGeZF4t",
+      "marketPda": "BCc3vrY1tFbfSxVCfwcBvymFPysJEtgoYhLVm5JkBvjB",
+      "marketId": 242877651294233
+    },
+    {
+      "label": "Create Binary Market: ETH above $1,500 by Dec 19?",
+      "signature": "vAMbwzqQeYpGShUTCiY1TukzUpi79jHqeepQhpwbvoKpoR4XajZ9Vh6cBJEFfNjDBwQcQcJdqGTRzNHXPEcgfkC",
+      "marketPda": "E1eJC4ANMPBfE8VLzqYJ8Wq3J6WabtftX2Tw3jpBefSr",
+      "marketId": 251319877221911
+    },
+    {
+      "label": "Buy YES 35 mUSDC on SOL $52-$62 band leg",
+      "signature": "5gTZ6F4M9yBuX5MecQXG5PWbmrXKnwXJQY6Jpk4M43khCzEuosxrLJAF7rDApP4v39KM4h4wnUzvoeVprsZDis4i",
+      "marketPda": "BgNcWuPqfs7ntUe5971kP194zf2dmTybscor6AYLENa8"
+    },
+    {
+      "label": "Buy YES 30 mUSDC on SOL > $62 band leg",
+      "signature": "4TJhkWtcnwU3FpvhBLrDWXyFMPaaNQ2QcMtKcsgZhLc1G8T14Bue1FuCYTKWddgeARXjNifiaUc1QWUGYz857GjL",
+      "marketPda": "GuEdeJUWiGEXyhgU4aGhuHFNfxmpxHSaxbgxiKViS4pk"
+    },
+    {
+      "label": "Buy YES 20 mUSDC on SOL above $60",
+      "signature": "2Y4Gm2EfTg2KyE32jcJK1BBbM4SysYNsgDSEgyX51MxKdXPsWLr62AnLikSY2ibUmkgewY7drzNbpwU4EcMu8rEN",
+      "marketPda": "GVH8DbLkfGq2Nf3mxnEMu7t58cJMSkrrHKmisWS8pWAf"
+    },
+    {
+      "label": "Deposit 30 mUSDC LP on SOL above $60",
+      "signature": "2FdHkcNVQwThgGEEo579YSCexCDM9tjEmBjJtc6GwGaJv451jedNT6vDeAWD187B4yRgwkPPfsBy7yHnTF9fg3tu",
+      "marketPda": "GVH8DbLkfGq2Nf3mxnEMu7t58cJMSkrrHKmisWS8pWAf"
+    },
+    {
+      "label": "Buy NO 15 mUSDC on BTC above $48,000",
+      "signature": "53VhP6ahxfAmxyxZLyH7jssarMXRtAKm5Gz6sds5t9UKbrDYfUxhQ9wHgeczKgY6SbhCS7vmtKYdNFa1p9wtQSE",
+      "marketPda": "BCc3vrY1tFbfSxVCfwcBvymFPysJEtgoYhLVm5JkBvjB"
+    },
+    {
+      "label": "Buy YES 15 mUSDC on ETH above $1,500",
+      "signature": "2fX4YL2VUBuJ794TRSjX9kXHwbvbywnFokQ37suLmLZ1dsNo8uVq1XfZX8SdMUrBZpPeFRFf5A9dbFWQkvBpJqav",
+      "marketPda": "E1eJC4ANMPBfE8VLzqYJ8Wq3J6WabtftX2Tw3jpBefSr"
+    }
+  ]
+}

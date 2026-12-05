@@ -1,0 +1,10 @@
+.env
+.env.*
+devnet-wallet.json
+node_modules/
+web/node_modules/
+web/dist/
+media/
+*.log
+.DS_Store
+
